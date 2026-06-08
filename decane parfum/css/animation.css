@@ -1,0 +1,9 @@
+@import url("./global.css");
+
+.fade-down {
+  animation: fadeIn 500ms ease-in-out both;
+}
+
+.scale-in {
+  animation: fadeUp 420ms ease-in-out both;
+}

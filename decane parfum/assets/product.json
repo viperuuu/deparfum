@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Noir Ambre",
+    "category": "Amber",
+    "price": 385000,
+    "stock": 18
+  },
+  {
+    "id": 2,
+    "name": "Velvet Rose",
+    "category": "Floral",
+    "price": 340000,
+    "stock": 22
+  }
+]

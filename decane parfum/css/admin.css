@@ -1,0 +1,6 @@
+@import url("./global.css");
+
+.admin-page {
+  min-height: 100vh;
+  background: var(--black);
+}

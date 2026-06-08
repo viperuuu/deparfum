@@ -1,0 +1,5 @@
+@import url("./global.css");
+
+.auth-page {
+  background: var(--black);
+}
