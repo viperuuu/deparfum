@@ -1,7 +1,7 @@
-# Project website DecantParfum Tugas Besar KBT
+# Project Website DecantParfum Tugas Besar KBT
 
-Website ini saya buat untuk project tugas besar Kewirausahaan Berbasis Teknologi  
+Website ini saya buat untuk project tugas besar Kewirausahaan Berbasis Teknologi.
 
-## fitur-fiturnya
-.tampilan menu login
-.halaman
+## Fitur-Fiturnya
+* Tampilan menu login
+* Halaman utama
